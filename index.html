@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Locket Gold — Thương hiệu của bạn</title>
+  <meta name="description" content="Locket Gold chính hãng — trang sức vàng cao cấp. Lựa chọn nhiều mẫu, đặt hàng nhanh." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#">LocketGold</a>
+      <nav class="nav">
+        <a href="#products">Sản phẩm</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#contact">Liên hệ</a>
+        <button id="cart-btn">Giỏ hàng (<span id="cart-count">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h1>Locket Gold — Vẻ đẹp lưu giữ ký ức</h1>
+          <p>Vòng cổ locket mạ vàng 18K, thiết kế tinh tế. Miễn phí gói quà & giao hàng toàn quốc.</p>
+          <a class="cta" href="#products">Xem sản phẩm</a>
+        </div>
+        <div class="hero-image">
+          <!-- Thay bằng ảnh sản phẩm đẹp của bạn -->
+          <img src="images/hero-locket.jpg" alt="Locket gold" />
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="container products-section">
+      <h2>Sản phẩm nổi bật</h2>
+      <div id="products-grid" class="products-grid">
+        <!-- Product cards will be injected by script -->
+      </div>
+    </section>
+
+    <section id="about" class="container about-section">
+      <h2>Giới thiệu</h2>
+      <p>LocketGold chuyên cung cấp locket, vòng cổ lưu giữ kỷ niệm — chế tác tỉ mỉ, vật liệu chọn lọc, đảm bảo chất lượng.</p>
+    </section>
+
+    <section id="contact" class="container contact-section">
+      <h2>Liên hệ đặt hàng</h2>
+      <p>Email: <a href="mailto:info@locketgold.example">info@locketgold.example</a> — Hotline: 0123-456-789</p>
+    </section>
+  </main>
+
+  <!-- Giỏ hàng modal -->
+  <div id="cart-modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close" id="close-cart">×</button>
+      <h3>Giỏ hàng</h3>
+      <div id="cart-items"></div>
+      <div class="cart-summary">
+        <div>Tổng: <strong id="cart-total">0₫</strong></div>
+        <button id="checkout-btn" class="cta">Thanh toán</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout modal (mô phỏng) -->
+  <div id="checkout-modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close" id="close-checkout">×</button>
+      <h3>Thông tin đặt hàng</h3>
+      <form id="checkout-form">
+        <label>Tên đầy đủ
+          <input type="text" id="customer-name" required />
+        </label>
+        <label>Số điện thoại
+          <input type="tel" id="customer-phone" required />
+        </label>
+        <label>Địa chỉ giao hàng
+          <input type="text" id="customer-address" required />
+        </label>
+        <label>Email
+          <input type="email" id="customer-email" />
+        </label>
+        <p class="note">* Đây là form mô phỏng. Để chấp nhận thanh toán trực tuyến, tích hợp Stripe/PayPal phía sau.</p>
+        <button type="submit" class="cta">Xác nhận đơn</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> LocketGold — Bảo lưu mọi quyền.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
